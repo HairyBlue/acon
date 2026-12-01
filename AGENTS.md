@@ -43,6 +43,7 @@ Check `.agents/INDEX.md` or `.agents/skills/` only when specialized domain guida
 | Security audits, git guardrails, worktrees, shell scripts, pre-commit | [`security-devops`](.agents/skills/security-devops/SKILL.md) |
 | Anti-overengineering (`ponytail`), MPOR/progress reports, plans, handoffs, inbox triage, day planning, job scouting | [`productivity`](.agents/skills/productivity/SKILL.md) (alias: [`assistant`](.agents/skills/assistant/SKILL.md)) |
 | SEO strategy, keyword mapping, technical SEO & CRO audits, content briefs | [`seo-growth`](.agents/skills/seo-growth/SKILL.md) |
+| Sports storyboarding, individual technique, and team tactics | [`sports`](.agents/skills/sports/SKILL.md) |
 | SOPs & checklists, client status updates & scope guard, competitor/spend audits | [`business`](.agents/skills/business/SKILL.md) |
 | Amazon FBA research, listing SEO, PPC wasted-spend audits, inventory/review triage | [`amazon-ops`](.agents/skills/amazon-ops/SKILL.md) |
 

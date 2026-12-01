@@ -42,6 +42,7 @@ Capability and optional-learning discovery pointers are informed by Fleet `docs/
 | **Inbox triage, reply drafts & second-brain notes** | Filter emails/messages into crisp replies and clean local Markdown notes | [`.agents/skills/productivity/inbox-and-notes-triage/SKILL.md`](skills/productivity/inbox-and-notes-triage/SKILL.md) |
 | **Personal day planning** | Prioritize daily tasks, schedules, and non-coding ops | [`.agents/skills/productivity/personal-day-planning/SKILL.md`](skills/productivity/personal-day-planning/SKILL.md) |
 | **OnlineJobs.ph & remote job scouting** | Evaluate postings, catch attention checks/red flags, draft tailored proposals | [`.agents/skills/productivity/job-hunt-onlinejobs/SKILL.md`](skills/productivity/job-hunt-onlinejobs/SKILL.md) |
+| **Sports storyboarding, technique & tactics** | Numbered sports animation panels, editor steps, player mechanics, and team positioning | [`.agents/skills/sports/SKILL.md`](skills/sports/SKILL.md) |
 | **SEO & organic growth** | Keyword opportunity mapping, technical SEO/CRO audits, intent-first briefs | [`.agents/skills/seo-growth/SKILL.md`](skills/seo-growth/SKILL.md) |
 | **Business & client operations** | SOP builder, client status/scope guard, competitor & spend audit | [`.agents/skills/business/SKILL.md`](skills/business/SKILL.md) |
 | **Amazon FBA & Seller Central ops** | ASIN/margin research, listing SEO, PPC wasted-spend audit, FBA restock/reviews | [`.agents/skills/amazon-ops/SKILL.md`](skills/amazon-ops/SKILL.md) |
