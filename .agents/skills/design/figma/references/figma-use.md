@@ -1,0 +1,10 @@
+# Write editable nodes, components, variables, or Auto Layout in Figma Design
+
+1. Resolve the file and explicit node IDs before scripting. In a Figma URL, read the file key from the path and normalize a `node-id` URL value such as `12-34` to `12:34` when the tool expects Plugin API IDs. Check the editor, current page, and target node type. Prefer structured inspection tools for ordinary reads.
+2. For Plugin API work, discover the active schemas for `use_figma` and any session, screenshot, or library tools. Supply the file key and any required session context from the actual responses. Keep the same session ID for calls that accept it. Use the tool's advertised skill metadata convention if present.
+3. Read nodes by explicit ID with `await figma.getNodeByIdAsync(id)` and check for missing or incompatible nodes before changing anything. Scope operations to the target page. Resolve component keys and variable IDs from the active file or library. Use `await figma.loadFontAsync(font)` before changing text and load each affected font when a text range mixes styles.
+4. Make small batches. Create and name native layers, append them to the intended parent, then apply sizing, layout, and token bindings. Return affected node IDs and changed properties from each call. Inspect the actual state after a partial failure before retrying so children, assets, and variants are not duplicated.
+5. For Figma Design screen edits also read [screen assembly](figma-generate-design.md). For reusable library assets read [library construction](figma-generate-library.md). For a board or deck use the [FigJam](figma-use-figjam.md) or [Slides](figma-use-slides.md) instructions.
+6. Read back changed nodes and render the target. Confirm that instances are linked, styles resolve, fonts render, and responsive sizing works. Report any unavailable write or render operation.
+
+Local instructions authored for ACON. [Figma workflow source](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-use/SKILL.md)
