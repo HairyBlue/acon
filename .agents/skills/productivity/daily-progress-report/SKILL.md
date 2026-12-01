@@ -66,6 +66,39 @@ This is a general output format, not a Trello integration. Add it only when requ
 - Do not assume weekly grouping for daily requests, turn a daily update into a monthly card, or mix previous-period accomplishments into the selected period.
 - Provide paste-ready text in chat. Do not discover integrations, post, create cards, or mark board tasks complete; publishing is a separate explicitly authorized workflow.
 
+### Davao del Sur Website — Reporting instructions for AI
+
+#### Notion page structure
+
+File each report under MPOR → Year → Month → Reporting period. Use the 1st–15th and the 16th through the actual last day of the month for standard half-month reports. Use the exact date range if a custom period is requested. Reuse the existing year, month, and period pages.
+
+#### MPOR table
+
+Put the MPOR table first on the period page. Follow the office template and count each distinct, verified accomplishment once in the period supported by the evidence. Include verified uncommitted work, label it Uncommitted, and avoid counting the same work again after it is committed.
+
+#### Trello card draft
+
+Below the MPOR table, include one paste-ready Trello card title and description. Title format: Davao del Sur Website — <key outcomes> | <date range>, <year>.
+
+Start the description with 🗓️ Daily Breakdown. Use full weekday and date headings in chronological order. Group consecutive dates only when the evidence supports the range. Under each heading, list Branch, Status, and Key Achievements, with the accomplishments nested under Key Achievements.
+
+```markdown
+Davao del Sur Website — <key outcomes> | Nov. 16–30, 2026
+
+🗓️ Daily Breakdown
+
+Monday, November 16, 2026
+- **Branch:** `<verified branch>`
+- **Status:** <work phase or outcome>
+- **Key Achievements:**
+  - <verified accomplishment>
+    - <supporting detail, if useful>
+```
+
+#### Finished reports
+
+Keep the MPOR table and Trello draft focused on the work, outcomes, and status. Keep AI references, skill names, prompts, agent instructions, and internal process notes on this guide page or in internal guidance. Leave them out of finished reports and card drafts.
+
 ### Illustrative weekly card example
 
 The following is fictional format guidance, not this user's work history.
