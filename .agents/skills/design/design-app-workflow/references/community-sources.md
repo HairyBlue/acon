@@ -1,6 +1,6 @@
 # Figma Community references
 
-The [Figma Community AI skills library](https://www.figma.com/community/ai-skills?resource_type=skills) is a paginated public directory. These are the twelve entries in the supplied screenshot, matched against the live Popular listing on December 1, 2026. All twelve detail pages exposed instructions. The review covered the displayed text, with partial coverage for `better-interface`, `create-anatomy`, and `component-handoff` because their instruction views were truncated in the extracted text. Other pages of the directory were outside this review. The [Figma skill](../SKILL.md) routes to local instructions for the reviewed tasks.
+The [Figma Community AI skills library](https://www.figma.com/community/ai-skills?resource_type=skills) is a paginated public directory. These are the twelve entries in the supplied screenshot, matched against the live Popular listing on December 1, 2026. All twelve detail pages exposed instructions. The review covered the displayed text, with partial coverage for `better-interface`, `create-anatomy`, and `component-handoff` because their instruction views were truncated in the extracted text. Other pages of the directory were outside this review.
 
 | Community resource | Listed author | Related workflow |
 | --- | --- | --- |
@@ -17,4 +17,4 @@ The [Figma Community AI skills library](https://www.figma.com/community/ai-skill
 | [component-handoff](https://www.figma.com/community/skill/67998/component-handoff) | Mauro Berteri | Component handoff |
 | [balise-ux-writing](https://www.figma.com/community/skill/64048/balise-ux-writing) | Steven H-A | Interface copy |
 
-The existing ACON skills `better-interface` and `find-animation-opportunities` cover those tasks. The other ten Community workflows have independently authored instructions in this folder. Public listings are credited as sources for scope and attribution.
+ACON uses independently authored instructions. General guidance lives in design craft, better-interface, and design-app-workflow. Figma canvas procedures live in figma-use. Public listings are credited for scope and attribution.

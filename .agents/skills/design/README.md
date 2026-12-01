@@ -11,6 +11,8 @@ Master design suite for ACON, combining craft-first interface engineering to era
   - **[`commands/design-deslop.md`](interface-design/commands/design-deslop.md)**: Surgical checklist to remove AI-generated signatures.
   - **[`commands/design-review.md`](interface-design/commands/design-review.md)**: Strict multi-pass craft and hierarchy auditor.
   - **[`reference/system-template.md`](interface-design/reference/system-template.md)**: Design memory template to lock tokens across sessions.
+- **[`design-app-workflow/`](design-app-workflow/SKILL.md)**: Shared design, app workflow, and Designer–Backend–Frontend handoff.
+- **[`figma-use/`](figma-use/SKILL.md)**: Native Figma inspection, editing, and handoff.
 - **[`better-interface/`](better-interface/SKILL.md)**: Read-only multi-domain audit of existing UI across accessibility, layout, writing, typography, and polish.
 - **[`find-animation-opportunities/`](find-animation-opportunities/SKILL.md)**: Read-only discovery and evidence-based rejection of existing-UI motion candidates.
 - **[`impeccable/`](impeccable/SKILL.md)**: Master Impeccable Design Director suite (23 lifecycle commands, craft floor, mechanical anti-pattern detector).

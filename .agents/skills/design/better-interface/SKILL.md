@@ -24,6 +24,8 @@ A single-view craft/hierarchy review belongs to [the existing design review](../
 
 ## Gather evidence before judging
 
+For a product flow, inspect entry, frequent actions, recovery, and completion. Compare a common path and one relevant edge case when evidence supports both. Check platform conventions, data labels and units, and whether task hierarchy and navigation need attention before visual polish.
+
 Separate what the evidence shows from interpretation:
 
 - **Source-only:** cite `path:line` for each source-based finding. Describe what the code establishes; source inspection alone does not prove a rendered result or runtime behavior.
@@ -55,9 +57,13 @@ Return a concise report in the current interaction; do not persist it automatica
 
 - **Scope and mode:** named surface, task, assumptions, quick/full.
 - **Coverage:** each of the five domains and each named surface/state, marked complete, partial, not in scope, or **Not verified**.
-- **Prioritized findings (at most five):** domain; `CRITICAL|HIGH|MEDIUM|LOW` severity; evidence and evidence kind; observed fact; root cause or explicitly labeled hypothesis; supported user impact; specific recommended decision; priority rationale. Identify every unverified assertion as **Not verified**.
+- **Prioritized findings (at most five):** domain; `CRITICAL|HIGH|MEDIUM|LOW` severity; evidence and evidence kind; observed fact; root cause or explicitly labeled hypothesis; supported user impact; specific recommended decision and an observable confirmation check; priority rationale. Identify every unverified assertion as **Not verified**.
 - **Rejected candidates:** screened-out candidate and evidence-based reason, or `None identified`.
 - **Verification gaps:** unavailable source, state, viewport, keyboard or runtime checks.
 - **Verdict:** `READY`, `NEEDS_WORK`, or `INSUFFICIENT_EVIDENCE`, with a short evidence-grounded reason.
 
 The verdict is advisory. Do not approve a product change on behalf of its owner and do not make fixes. Implementation requires a separate bounded assignment. A report based only on text/screenshots must say so; this skill does not make checks automatic or confer tools or authorization.
+
+Local instructions authored for ACON. [Community listing by ディマ ⨲](https://www.figma.com/community/skill/39284/senior-uiux-product-designer)
+
+Local instructions authored for ACON. [Community listing by Joey Primiani](https://www.figma.com/community/skill/65434/superfuture-design-review)

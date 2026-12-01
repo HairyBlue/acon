@@ -11,6 +11,22 @@ This suite provides the foundational craft engineering principles needed to make
 
 ---
 
+## Choose guidance by task and artifact
+
+| Task or artifact | Guidance |
+| --- | --- |
+| Broad read-only critique of an existing interface from screenshots, code, or an observed flow | [better-interface](better-interface/SKILL.md) |
+| Focused visual hierarchy or craft critique | [Interface design review](interface-design/commands/design-review.md) |
+| Broader technical or design-system audit | [Impeccable](impeccable/SKILL.md) |
+| Motion discovery on an existing interface | [find-animation-opportunities](find-animation-opportunities/SKILL.md) |
+| Responsive layouts, component specifications, or a design-to-code handoff | [design-app-workflow](design-app-workflow/SKILL.md) and the relevant craft references |
+| Validation, permissions, response states, or recovery across roles | [Interaction contract](design-app-workflow/references/interaction-contract.md) |
+| A usability test plan | [Usability test planning](design-app-workflow/references/usability-test-guide.md) |
+| A native file, canvas edit, or app-specific handoff | [design-app-workflow](design-app-workflow/SKILL.md) and the requested app's workflow |
+| Native Figma retrieval, inspection, editing, or handoff | [figma-use](figma-use/SKILL.md) alongside the applicable shared guidance |
+
+A screenshot of a Figma frame supplies visual evidence. Add figma-use when you also need to read or change the underlying Figma artifact.
+
 ## Architecture: The Four Pillars of Design
 
 ```
@@ -49,16 +65,6 @@ This suite provides the foundational craft engineering principles needed to make
 ## 🧭 Intent-to-Style Routing Guide
 
 When the user or product specification expresses a desired aesthetic, route to the designated style skill:
-
-For an explicitly requested multi-domain audit of an existing interface, use [`better-interface`](better-interface/SKILL.md); a narrow craft/hierarchy review remains [`interface-design/commands/design-review.md`](interface-design/commands/design-review.md), and a broader technical design audit remains [`impeccable`](impeccable/SKILL.md). For explicit read-only discovery of motion opportunities in existing UI, use [`find-animation-opportunities`](find-animation-opportunities/SKILL.md). Routine building, styling, or fixing stays on this suite's existing implementation path. These audit skills do not apply fixes, replace the craft floor, or supply unavailable tools.
-
-### Choose skills by task and app
-
-Use the general design skills for critique, accessibility, hierarchy, usability, and motion across apps. Use the [design app workflow](design-app-workflow/SKILL.md) for the shared process of inspecting, editing, verifying, and handing off designs. Add [Figma](figma/SKILL.md) when you need to retrieve a Figma frame, inspect or edit its native canvas or components, or prepare a Figma-specific handoff.
-
-For a broad critique of a Figma frame, use `better-interface` to evaluate the design and add `figma` if you need to retrieve or inspect the frame. If the request also includes edits, use the relevant Figma edit workflow for the authorized changes.
-
-When adding guidance, ask whether it still applies in another design app. Put reusable guidance in the relevant general design skill. Put guidance that depends on Figma in `figma/references/` and route to it from `figma/SKILL.md`. Link to the shared guidance when a workflow needs both.
 
 ### 1. "I want a CLEAN design" (Minimalist, Airy, Uncluttered)
 - **Primary Preset**: **[`styles/clean/DESIGN.md`](styles/clean/DESIGN.md)**

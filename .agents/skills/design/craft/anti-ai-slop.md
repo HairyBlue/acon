@@ -233,3 +233,9 @@ Run this before declaring any UI complete:
 
 **Identity**
 - [ ] Design cannot plausibly belong to 3 different companies (Brand Test passed)
+
+## Adapt an existing visual language
+
+Compare your proposed concept beside reference screens. Check whether its structure, type treatments, color roles, density, and interaction conventions match the patterns the task still needs. State which patterns you reused and which the task required you to change.
+
+Local instructions authored for ACON. [Community listing by Amin](https://www.figma.com/community/skill/78028/anti-ui-slop)

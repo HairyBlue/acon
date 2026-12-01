@@ -170,3 +170,9 @@ If the subhead restates the headline, delete the subhead and combine them.
 - **All-caps emphasis**: Signals shouting. Use bold or a different hierarchy level instead.
 - **Exclamation marks in serious contexts**: "Your account has been suspended!" → use a calm factual statement.
 - **"Please" overuse**: Once per flow is polite. Everywhere is noise.
+
+## Check a complete flow
+
+Read the copy in flow order against the user's goal, system state, and next available action. Preserve product promises, legal meaning, terminology, and locale. Check the copy at supported widths and states. Flag missing product facts and localization-sensitive labels in handoff.
+
+Local instructions authored for ACON. [Community listing by Steven H-A](https://www.figma.com/community/skill/64048/balise-ux-writing)
