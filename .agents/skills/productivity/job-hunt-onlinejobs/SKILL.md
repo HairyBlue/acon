@@ -11,7 +11,7 @@ The user asks to look for job postings on OnlineJobs.ph (or Upwork, LinkedIn, We
 
 ## Process
 
-1. **Confirm Target Criteria:** Match listings against the user's target roles (Full-Stack, Backend, Frontend, AI/Automation, DevOps, and strictly technical/operational VA roles), tech stack, minimum hourly/monthly rate (USD/PHP), weekly hours (part-time, full-time, gig), timezone overlap, and communication constraints (e.g., non-voice / no cold calls if specified).
+1. **Confirm Target Criteria:** Match listings against the user's target roles (Full-Stack, Backend, Frontend, AI/Automation, DevOps, and strictly technical/operational VA roles), tech stack, minimum hourly/monthly rate ($3+ USD/hr floor equivalent, even in CAD or other currencies; keep expectations modest and competitive), weekly hours (up to 30 hrs/week, weekdays 7 PM to 12 AM PHT plus weekends; also apply to eligible full-time roles and negotiate part-time), timezone overlap, and communication constraints (e.g., non-voice / no cold calls if specified).
 2. **Tracker-First Deduplication:** Check any active job tracker first to deduplicate cross-posted listings across platforms (OnlineJobs.ph, Indeed, JobStreet, LinkedIn, Wellfound, company ATS) before evaluating or drafting.
 3. **Job Evaluation & Fit Table:** Extract Job Title, Employer/Company name, Offered Rate & Hours, Required Stack, Match Score (`Strong Match` / `Worth Considering` / `Skip` / `NOT SUITABLE`), and Source URL.
 4. **Hard Role Exclusions, VA Scope Limit & Skill-Mismatch Stop:**
@@ -21,15 +21,16 @@ The user asks to look for job postings on OnlineJobs.ph (or Upwork, LinkedIn, We
    - **Strict NO Marketing, Sales, or Community Roles:** Immediately mark `NOT SUITABLE` / `Skip` and NEVER auto-apply to ALL marketing, sales, creator/affiliate management, social media management, ad/SEO outreach, email/SMS marketing, funnel building, cold/warm outreach, lead-gen, appointment setting, and community manager/moderator roles (including Discord/Slack "Community Superstar", hype, or member engagement roles), even if the listing mentions Discord, Slack, Google Sheets, KPIs, or CRM.
    - **Strict VA Scope Limit (Transferable Technical/Ops Only):** Limit VA roles strictly to duties backed by verified technical/operational transferable skills: Technical VA, Automation/Webhook VA, Data/SQL/Reporting/Sheet-ops VA, Internal Portal/System Admin VA, and QA/Bug-Triage VA. Exclude generic VA, executive/personal VA, creator/community VA, e-commerce store-hype VA, and marketing/sales-ops VA. Daily Discord, Slack, or Google Sheets usage does NOT make community or marketing VA roles transferable. Borderline VA or marketing-adjacent roles must be marked `Skip` / `NOT SUITABLE` (or at most `NEEDS REVIEW`, NEVER `AUTO-APPLY ELIGIBLE`).
    - **Specialized Skill-Mismatch Hard Stop:** Flag and skip (or block auto-apply on) roles whose core requirement is an unrelated specialty outside the candidate's verified stack; never inflate tenure or fabricate skills.
-   - **Full-Time Roles (Apply & Negotiate Part-Time):** Do NOT skip or mark `NOT SUITABLE` / `Skip` eligible roles solely because they are listed as full-time. Still apply to eligible full-time postings, and politely negotiate whether part-time (~20 h/week, weekdays 7 PM to 12 AM PHT) is possible.
+   - **Full-Time Roles (Apply & Negotiate Part-Time):** Do NOT skip or mark `NOT SUITABLE` / `Skip` eligible roles solely because they are listed as full-time. Still apply to eligible full-time postings, and politely negotiate whether part-time (up to 30 hrs/week, weekdays 7 PM to 12 AM PHT plus weekends) is possible.
 5. **Hidden Attention-Check Detector:** Scan the full listing text for secret screening instructions buried by employers (e.g., *"Put the word MANGO in your subject line"* or *"Answer these 3 questions in the first line"*) and call them out at the top.
 6. **Red-Flag & Exploitation Filter:** Flag lowball rates for one-person-team / 5-in-1 roles, unpaid "trial projects" that build real production features, requests to move immediately to Telegram/WhatsApp, or invasive screen-monitoring demands.
 7. **Anti-AI-Slop Proposal Drafter:** Write a short, casual, direct subject line and message that obeys any attention-check keyword first, avoids formal cover-letter tone or generic AI openings, and follows these rules:
    - **Lead with what you bring to the table (outcomes and value, not a tech-stack list):** Focus on how you can help with the employer's actual problem, workflow, or goals (what you can ship, fix, automate, or take off their plate) instead of just listing all your tech skills. Mention only the 1-2 most relevant tools naturally in context when helpful; never dump a resume-style stack list.
    - **Keep it short and casual:** Default to 2-4 short, plain sentences (roughly 50-100 words total). Write like a real developer sending a quick, direct message, never like a formal cover letter or AI spec sheet.
    - **Keep screening answers tight:** When an employer asks multiple screening questions, answer each in 1 short sentence or one concise inline line (answer required questions concisely in 1 short line each, no filler questions). Never write multi-paragraph numbered essays, architecture dumps, or corporate filler (no "To be upfront", "dependable services", or "Best regards").
-   - **Stay natural and relevant:** Vary openings naturally, mention only relevant hands-on work, and use a simple greeting ("Hi Jerry," or "Hey team,") with a short sign-off ("Thanks,\nNicki" or just "Nicki").
-   - **Negotiate part-time on full-time postings:** When applying to an eligible full-time role, keep the tone casual and politely ask if part-time (~20 h/week, weekdays 7 PM to 12 AM PHT) is possible.
+   - **Stay natural and relevant:** Vary openings naturally, mention only relevant hands-on work, and use a simple greeting ("Hi Jerry," or "Hi team,") with a short sign-off ("Thanks,\nNicki" or just "Nicki"). Never start any job application with "Hey"; always use "Hi <Name>," or "Hi team," instead.
+   - **Modest rate policy ($3+ USD/hr floor):** Go lower on rates when appropriate as long as it is not below $3 USD/hr equivalent (even in CAD or other currencies), and keep quoted or expected rates modest and competitive rather than quoting high expectations.
+   - **Negotiate part-time on full-time postings:** When applying to an eligible full-time role, keep the tone casual and politely ask if part-time (up to 30 hrs/week, weekdays 7 PM to 12 AM PHT plus weekends) is possible.
    - **Strict no-emdash rule:** Never use emdashes anywhere in job applications, messages, subject lines, or examples. Use commas, periods, parentheses, or plain hyphens (`-`) instead, and use plain hyphens or "to" for date and time ranges (for example, `Dec 2023 - Nov 2025` or `7 PM to 12 AM PHT`).
 
 ## Output
@@ -40,9 +41,9 @@ Use: Job Match Table, Hidden Attention-Check Alert, Red-Flag Assessment, and Cop
 
 ```text
 Subject: Applying for Full-Stack Developer
-Hey Alex,
+Hi Alex,
 
-Saw your post and I can help you ship new features, fix bugs, and keep your API integrations and deployments running smoothly without needing much hand-holding. I have built and maintained production web apps, internal portals, and automated workflows end to end, so I am comfortable jumping into an existing codebase and clearing backlog fast. I can do 15 to 20 hours a week (7 PM to 12 AM PHT) and am happy to share my GitHub or chat details.
+Saw your post and I can help you ship new features, fix bugs, and keep your API integrations and deployments running smoothly without needing much hand-holding. I have built and maintained production web apps, internal portals, and automated workflows end to end, so I am comfortable jumping into an existing codebase and clearing backlog fast. I can do up to 30 hours a week (weekdays 7 PM to 12 AM PHT plus weekends) and am happy to share my GitHub or chat details.
 
 Thanks,
 Nicki
