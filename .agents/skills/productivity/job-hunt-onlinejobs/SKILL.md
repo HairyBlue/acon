@@ -73,5 +73,6 @@ Nicki
 - **Strict No-Emdash & Two-Mode Length Rule:** Never use emdashes anywhere in job applications, messages, subject lines, or examples; for Option 1 (pitch/screening), default to 2-4 short, casual sentences and 1-line answers with zero filler questions; for Option 2 (CV-only), write a short, formal message with no pitching and no extra links.
 - **Conversation-First Links Policy:** Do not include resume/CV, GitHub, or portfolio links unless the posting explicitly asks for them or they are clearly needed to win a reply.
 - **Scout-Only vs. Draft/Apply Separation:** Default to read-only scouting and draft preparation. Never spend limited platform apply credits/points or submit an application without meeting the user's fit threshold and explicit authorization.
+- **OnlineJobs.ph Apply Points (AP) Policy:** If an employer specifies 1 to 3 AP, **DO apply** to the eligible role using that 1-3 AP (do not skip). Only flag `NEEDS HUMAN ACTION` if the employer requires more than 3 AP (4+ AP) or if spending the AP would cross the remaining AP floor (10 or fewer AP remaining).
 - **Human-Only Blocker Stop:** External application forms, video/Loom requests, CAPTCHA/OTP gates, or binding commitments must be marked `NEEDS REVIEW` / `NEEDS HUMAN ACTION` rather than bypassed or guessed.
 - Never bypass logins, CAPTCHAs, or anti-bot gates.
