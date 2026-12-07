@@ -31,6 +31,7 @@ The user asks to look for job postings on OnlineJobs.ph (or Upwork, LinkedIn, We
    - **Stay natural and relevant:** Vary openings naturally, mention only relevant hands-on work, and use a simple greeting ("Hi Jerry," or "Hi team,") with a short sign-off ("Thanks,\nNicki" or just "Nicki"). Never start any job application with "Hey"; always use "Hi <Name>," or "Hi team," instead.
    - **Modest rate policy ($3+ USD/hr floor):** Go lower on rates when appropriate as long as it is not below $3 USD/hr equivalent (even in CAD or other currencies), and keep quoted or expected rates modest and competitive rather than quoting high expectations.
    - **Negotiate part-time on full-time postings:** When applying to an eligible full-time role, keep the tone casual and politely ask if part-time (up to 30 hrs/week, weekdays 7 PM to 12 AM PHT plus weekends) is possible.
+   - **Links Policy (Conversation-First):** When applying, do NOT include resume/CV, GitHub, or portfolio links by default; only include them when the job posting explicitly asks for them or when you feel it is clearly best to include them to win a reply (the goal is to keep the message conversational so the employer replies).
    - **Strict no-emdash rule:** Never use emdashes anywhere in job applications, messages, subject lines, or examples. Use commas, periods, parentheses, or plain hyphens (`-`) instead, and use plain hyphens or "to" for date and time ranges (for example, `Dec 2023 - Nov 2025` or `7 PM to 12 AM PHT`).
 
 ## Output
@@ -43,7 +44,7 @@ Use: Job Match Table, Hidden Attention-Check Alert, Red-Flag Assessment, and Cop
 Subject: Applying for Full-Stack Developer
 Hi Alex,
 
-Saw your post and I can help you ship new features, fix bugs, and keep your API integrations and deployments running smoothly without needing much hand-holding. I have built and maintained production web apps, internal portals, and automated workflows end to end, so I am comfortable jumping into an existing codebase and clearing backlog fast. I can do up to 30 hours a week (weekdays 7 PM to 12 AM PHT plus weekends) and am happy to share my GitHub or chat details.
+Saw your post and I can help you ship new features, fix bugs, and keep your API integrations and deployments running smoothly without needing much hand-holding. I have built and maintained production web apps, internal portals, and automated workflows end to end, so I am comfortable jumping into an existing codebase and clearing backlog fast. I can do up to 30 hours a week (weekdays 7 PM to 12 AM PHT plus weekends) and would be glad to chat about what you need built.
 
 Thanks,
 Nicki
@@ -53,6 +54,7 @@ Nicki
 
 - **Zero Auto-Apply on Excluded or Borderline Roles:** Never draft an application pitch for or auto-apply to senior/lead/manager roles, WordPress roles, marketing, sales, community-mod/hype, generic VA, or marketing-adjacent VA roles. Mark excluded roles `NOT SUITABLE` / `Skip`; borderline cases are at most `NEEDS REVIEW` and NEVER `AUTO-APPLY ELIGIBLE`.
 - **Strict No-Emdash & Casual Length Rule:** Never use emdashes anywhere in job applications, messages, subject lines, or examples; default to 2-4 short, casual sentences and 1-line answers to required screening questions with zero filler questions.
+- **Conversation-First Links Policy:** Do not include resume/CV, GitHub, or portfolio links unless the posting explicitly asks for them or they are clearly needed to win a reply.
 - **Scout-Only vs. Draft/Apply Separation:** Default to read-only scouting and draft preparation. Never spend limited platform apply credits/points or submit an application without meeting the user's fit threshold and explicit authorization.
 - **Human-Only Blocker Stop:** External application forms, video/Loom requests, CAPTCHA/OTP gates, or binding commitments must be marked `NEEDS REVIEW` / `NEEDS HUMAN ACTION` rather than bypassed or guessed.
 - Never bypass logins, CAPTCHAs, or anti-bot gates.
