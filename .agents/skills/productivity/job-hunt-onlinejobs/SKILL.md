@@ -24,21 +24,26 @@ The user asks to look for job postings on OnlineJobs.ph (or Upwork, LinkedIn, We
    - **Full-Time Roles (Apply & Negotiate Part-Time):** Do NOT skip or mark `NOT SUITABLE` / `Skip` eligible roles solely because they are listed as full-time. Still apply to eligible full-time postings, and politely negotiate whether part-time (up to 30 hrs/week, weekdays 7 PM to 12 AM PHT plus weekends) is possible.
 5. **Hidden Attention-Check Detector:** Scan the full listing text for secret screening instructions buried by employers (e.g., *"Put the word MANGO in your subject line"* or *"Answer these 3 questions in the first line"*) and call them out at the top.
 6. **Red-Flag & Exploitation Filter:** Flag lowball rates for one-person-team / 5-in-1 roles, unpaid "trial projects" that build real production features, requests to move immediately to Telegram/WhatsApp, or invasive screen-monitoring demands.
-7. **Anti-AI-Slop Proposal Drafter:** Write a short, casual, direct subject line and message that obeys any attention-check keyword first, avoids formal cover-letter tone or generic AI openings, and follows these rules:
-   - **Lead with what you bring to the table (outcomes and value, not a tech-stack list):** Focus on how you can help with the employer's actual problem, workflow, or goals (what you can ship, fix, automate, or take off their plate) instead of just listing all your tech skills. Mention only the 1-2 most relevant tools naturally in context when helpful; never dump a resume-style stack list.
-   - **Keep it short and casual:** Default to 2-4 short, plain sentences (roughly 50-100 words total). Write like a real developer sending a quick, direct message, never like a formal cover letter or AI spec sheet.
-   - **Keep screening answers tight:** When an employer asks multiple screening questions, answer each in 1 short sentence or one concise inline line (answer required questions concisely in 1 short line each, no filler questions). Never write multi-paragraph numbered essays, architecture dumps, or corporate filler (no "To be upfront", "dependable services", or "Best regards").
-   - **Stay natural and relevant:** Vary openings naturally, mention only relevant hands-on work, and use a simple greeting ("Hi Jerry," or "Hi team,") with a short sign-off ("Thanks,\nNicki" or just "Nicki"). Never start any job application with "Hey"; always use "Hi <Name>," or "Hi team," instead.
-   - **Modest rate policy ($3+ USD/hr floor):** Go lower on rates when appropriate as long as it is not below $3 USD/hr equivalent (even in CAD or other currencies), and keep quoted or expected rates modest and competitive rather than quoting high expectations.
-   - **Negotiate part-time on full-time postings:** When applying to an eligible full-time role, keep the tone casual and politely ask if part-time (up to 30 hrs/week, weekdays 7 PM to 12 AM PHT plus weekends) is possible.
-   - **Links Policy (Conversation-First):** When applying, do NOT include resume/CV, GitHub, or portfolio links by default; only include them when the job posting explicitly asks for them or when you feel it is clearly best to include them to win a reply (the goal is to keep the message conversational so the employer replies).
-   - **Strict no-emdash rule:** Never use emdashes anywhere in job applications, messages, subject lines, or examples. Use commas, periods, parentheses, or plain hyphens (`-`) instead, and use plain hyphens or "to" for date and time ranges (for example, `Dec 2023 - Nov 2025` or `7 PM to 12 AM PHT`).
+7. **Application / Proposal Drafter (Two-Mode):** Obey any attention-check keyword first, use zero emdashes, and choose between these two modes based on what the posting asks for:
+   - **Option 1 (Posting asks for a pitch, screening answers, or why you are a good fit):**
+     - **Lead with what Nicki brings to the table (outcomes and value, not a tech-stack list):** Focus on how you can help with the employer's actual problem, workflow, or goals (what you can ship, fix, automate, or take off their plate) instead of just listing all your tech skills. Mention at most 1-2 relevant tools naturally in context when helpful; never dump a resume-style stack list.
+     - **Keep it short, plain, and casual:** Default to 2-4 short, plain sentences (roughly 50-100 words total). Write like a real developer sending a quick, direct message, never like a formal cover letter or AI spec sheet.
+     - **Keep screening answers tight:** Answer required screening questions in 1 short sentence or one concise inline line each. Never write multi-paragraph numbered essays, architecture dumps, or corporate filler (no "To be upfront", "dependable services", or "Best regards").
+     - **Stay natural and relevant:** Vary openings naturally, mention only relevant hands-on work, and use a simple greeting ("Hi Jerry," or "Hi team,") with a short sign-off ("Thanks,\nNicki" or just "Nicki"). Never start any job application with "Hey"; always use "Hi <Name>," or "Hi team," instead.
+     - **Modest rate policy ($3+ USD/hr floor):** Go lower on rates when appropriate as long as it is not below $3 USD/hr equivalent (even in CAD or other currencies), and keep quoted or expected rates modest and competitive rather than quoting high expectations.
+     - **Negotiate part-time on full-time postings:** When applying to an eligible full-time role, keep the tone casual and politely ask if part-time (up to 30 hrs/week, weekdays 7 PM to 12 AM PHT plus weekends) is possible.
+     - **Links Policy (Conversation-First):** Do NOT include resume/CV, GitHub, or portfolio links by default; only include them when the job posting explicitly asks for them or when you feel it is clearly best to include them to win a reply (the goal is to keep the message conversational so the employer replies).
+   - **Option 2 (Posting only asks to send a CV/resume or submit a simple application without questions):**
+     - **Short, formal message:** Write a brief, polite, formal note (no pitching, no extra links if the CV is already attached or not requested, and zero emdashes).
+   - **Strict no-emdash rule (both options):** Never use emdashes anywhere in job applications, messages, subject lines, or examples. Use commas, periods, parentheses, or plain hyphens (`-`) instead, and use plain hyphens or "to" for date and time ranges (for example, `Dec 2023 - Nov 2025` or `7 PM to 12 AM PHT`).
 
 ## Output
 
 Use: Job Match Table, Hidden Attention-Check Alert, Red-Flag Assessment, and Copy-Ready Subject Line + Proposal Draft.
 
 ### Example Application
+
+**Option 1 (Pitch / Screening Questions):**
 
 ```text
 Subject: Applying for Full-Stack Developer
@@ -50,10 +55,22 @@ Thanks,
 Nicki
 ```
 
+**Option 2 (CV-Only / Simple Application):**
+
+```text
+Subject: Application for Full-Stack Developer
+Dear Hiring Team,
+
+Please find my attached CV for the Full-Stack Developer position. Thank you for your time and consideration.
+
+Sincerely,
+Nicki
+```
+
 ## Guardrails
 
 - **Zero Auto-Apply on Excluded or Borderline Roles:** Never draft an application pitch for or auto-apply to senior/lead/manager roles, WordPress roles, marketing, sales, community-mod/hype, generic VA, or marketing-adjacent VA roles. Mark excluded roles `NOT SUITABLE` / `Skip`; borderline cases are at most `NEEDS REVIEW` and NEVER `AUTO-APPLY ELIGIBLE`.
-- **Strict No-Emdash & Casual Length Rule:** Never use emdashes anywhere in job applications, messages, subject lines, or examples; default to 2-4 short, casual sentences and 1-line answers to required screening questions with zero filler questions.
+- **Strict No-Emdash & Two-Mode Length Rule:** Never use emdashes anywhere in job applications, messages, subject lines, or examples; for Option 1 (pitch/screening), default to 2-4 short, casual sentences and 1-line answers with zero filler questions; for Option 2 (CV-only), write a short, formal message with no pitching and no extra links.
 - **Conversation-First Links Policy:** Do not include resume/CV, GitHub, or portfolio links unless the posting explicitly asks for them or they are clearly needed to win a reply.
 - **Scout-Only vs. Draft/Apply Separation:** Default to read-only scouting and draft preparation. Never spend limited platform apply credits/points or submit an application without meeting the user's fit threshold and explicit authorization.
 - **Human-Only Blocker Stop:** External application forms, video/Loom requests, CAPTCHA/OTP gates, or binding commitments must be marked `NEEDS REVIEW` / `NEEDS HUMAN ACTION` rather than bypassed or guessed.
