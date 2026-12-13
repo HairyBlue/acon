@@ -86,3 +86,12 @@ Nicki
 - **OnlineJobs.ph Apply Points (AP) Policy:** If an employer specifies 1 to 3 AP, **DO apply** to the eligible role using that 1-3 AP (do not skip). Only flag `NEEDS HUMAN ACTION` if the employer requires more than 3 AP (4+ AP) or if spending the AP would cross the remaining AP floor (10 or fewer AP remaining).
 - **Human-Only Blocker Stop:** External application forms, video/Loom requests, CAPTCHA/OTP gates, or binding commitments must be marked `NEEDS REVIEW` / `NEEDS HUMAN ACTION` rather than bypassed or guessed.
 - Never bypass logins, CAPTCHAs, or anti-bot gates.
+
+## 3-Bucket Parallel Search & Multi-Page Pagination (Pages 1–10)
+
+- **3-Bucket Parallel Search:** Split searches into 3 non-overlapping keyword buckets so 3 parallel runs or tabs can scout concurrently without duplicating queries:
+  - **Bucket 1 (Dev):** `developer, dev, full stack, web developer, vue, nuxt, laravel, nodejs, typescript, react, nextjs`
+  - **Bucket 2 (Tech VA & AI/Automation):** `tech va, technical va, automation, n8n, workflow, AI, Claude, Codex, AI agent, zapier, make`
+  - **Bucket 3 (Ops/Support/QA):** `IT support, QA, data ops, sysadmin, chat support, app support, reporting ops`
+- **Multi-Page Pagination (Pages 1–10):** Paginate across pages `1` to `10` per bucket (to catch buried or older eligible postings, not just page 1) and log the `Search Page / Cursor` in the Notion Jobs tracker alongside deduplication.
+- **Parallel Tab Hygiene & Rate-Limit Guard:** Open a separate browser tab per bucket (`openbot_browser.open`) so concurrent runs do not overwrite each other; if throttling or a security check appears, pause/stagger runs or reduce page depth.
