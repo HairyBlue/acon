@@ -1,32 +1,23 @@
 ---
 name: productivity
-description: "Master productivity and communication suite covering anti-overengineering (ponytail), MPOR and daily work reporting, plan interrogation (grill-me), conversation handoff, prompt calibration, technical writing, opt-in implementation planning (writing-plans), and repository adoption (adopt-acon)."
-license: MIT
-metadata:
-  author: acon
+description: Personal & agent orchestration suite covering workplace MPOR/SPOR reports, daily/weekly progress & Trello reports, OnlineJobs.ph scouting & proposals, prompt-master, grill-me design interviews, multi-agent crew orchestration, inbox/notes assistant, and ACON repo adoption.
 ---
 
-# Productivity Master Suite
+# Productivity, Personal Reporting & Crew Orchestration Suite
 
-This skill serves as the primary router and master guide for communication, alignment, anti-overengineering, progress/MPOR reporting, prompt engineering, and repository adoption in ACON.
+## Routing Table (Read the Matching Reference Guide First)
+Always read and follow the specific reference playbook below before executing any task in this domain:
 
----
+| Request / Workflow | Reference Playbook |
+| :--- | :--- |
+| **Workplace MPOR / SPOR report** (Efficiency table, date buckets, basis breakdown) | [`references/mpor-report.md`](references/mpor-report.md) |
+| **Daily, weekly, monthly, or custom progress report** & Notion/Trello card drafts | [`references/daily-progress-report.md`](references/daily-progress-report.md) |
+| **OnlineJobs.ph & remote job scouting**, screening rules & Option 2 / Option 1 letters | [`references/job-hunt-onlinejobs.md`](references/job-hunt-onlinejobs.md) |
+| **Write, fix, or optimize an AI prompt** or translate plain-language ideas into jargon | [`references/prompt-master.md`](references/prompt-master.md) (+ `references/prompt-master/*`) |
+| **Grill / stress-test an idea, plan, or architecture** via design-tree frontier rounds | [`references/grill-me.md`](references/grill-me.md) |
+| **Create, size, dispatch, isolate, review, or recap a multi-agent crew** | [`references/crew-orchestration.md`](references/crew-orchestration.md) |
+| **Inbox triage, natural reply drafts, Obsidian/Notion notes, or `<500-token` handoff** | [`references/personal-assistant.md`](references/personal-assistant.md) |
+| **Adopt or sync ACON** (`AGENTS.md` + categorized skills) into a target repository | [`references/adopt-acon.md`](references/adopt-acon.md) |
 
-## Suite Directory & Child Skills
-
-| Skill Name | Description & When to Activate | Child Path |
-| :--- | :--- | :--- |
-| **`ponytail`** | Pragmatically lazy senior engineer persona and anti-overengineering engine: 7-Rung Decision Ladder, YAGNI razor, review rubric, and debt ledger. | [`ponytail/SKILL.md`](ponytail/SKILL.md) |
-| **`mpor-report`** | MPOR Efficiency counts/totals with an approved accomplishment narrative; reconfirms current groups, rows, units, mappings, and quantities every period; optionally emits copy-ready card text. | [`mpor-report/SKILL.md`](mpor-report/SKILL.md) |
-| **`daily-progress-report`** | General user-requested daily, weekly, monthly, or custom progress report; provenance-labeled local Markdown for manual-only reporting or with optional user-authorized Git evidence. | [`daily-progress-report/SKILL.md`](daily-progress-report/SKILL.md) |
-| **`grill-me`** | Stress-test thinking in rounds across the decision frontier when requirements have genuine ambiguity. | [`grill-me/SKILL.md`](grill-me/SKILL.md) |
-| **`handoff`** | Compacts active conversation history into a structured handoff artifact for subsequent sessions. | [`handoff/SKILL.md`](handoff/SKILL.md) |
-| **`prompt-master`** | 9-dimension intent extraction, model-specific prompt calibration, and airtight agent task briefing. | [`prompt-master/SKILL.md`](prompt-master/SKILL.md) |
-| **`adopt-acon`** | Universal adoption and synchronization suite enforcing the Universal Physical Copy Invariant (zero symlinks) and Two-Tier AGENTS.md merge standard. | [`adopt-acon/SKILL.md`](adopt-acon/SKILL.md) |
-| **`writing-plans`** | Opt-in implementation planning (`docs/plans/`) — activate ONLY when explicitly requested (`/plan`) or for massive multi-system architectural rewrites. | [`writing-plans/SKILL.md`](writing-plans/SKILL.md) |
-| **`writing-for-agents`** | Guidelines and mechanics for authoring effective skills, rules, and memory files. | [`writing-for-agents/SKILL.md`](writing-for-agents/SKILL.md) |
-| **`technical-writing-for-engineers`** | Structured templates for engineering RFCs, post-mortems, and architectural decision records. | [`technical-writing-for-engineers/SKILL.md`](technical-writing-for-engineers/SKILL.md) |
-| **`developer-story`** | Authentic builder journeys, personal dispatches, and portfolio case studies using narrative arcs and the CASI framework. | [`developer-story/SKILL.md`](developer-story/SKILL.md) |
-| **`inbox-and-notes-triage`** | Filter emails/messages into actionable replies and distill rough notes or articles into clean local Markdown. | [`inbox-and-notes-triage/SKILL.md`](inbox-and-notes-triage/SKILL.md) |
-| **`personal-day-planning`** | Organize personal priorities, daily schedules, and non-coding operational tasks into an actionable plan. | [`personal-day-planning/SKILL.md`](personal-day-planning/SKILL.md) |
-| **`job-hunt-onlinejobs`** | Scout OnlineJobs.ph and remote job listings, catch hidden attention checks and red flags, and draft tailored proposals. | [`job-hunt-onlinejobs/SKILL.md`](job-hunt-onlinejobs/SKILL.md) |
+## Browser & External Action Safety
+- When scouting or verifying pages in a browser, inspect open tabs and take a fresh snapshot before acting, isolate concurrent searches in separate tabs, pause for human takeover on login/2FA/CAPTCHA walls, and never click final external `Submit / Send / Post / Apply / Pay / Delete` buttons without explicit user approval.

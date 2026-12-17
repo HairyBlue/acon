@@ -1,32 +1,26 @@
 ---
 name: engineering
-description: "Master engineering orchestration suite covering refactoring, bug diagnosis, code review, domain modeling, spec synthesis, architecture design, frontend conventions, and opt-in TDD."
-license: MIT
-metadata:
-  author: acon
+description: Software engineering suite covering ponytail anti-overengineering, deep-module codebase design & ADRs, REST APIs & zero-downtime DB migrations, debugging & refactoring, process automation & AI workflows, live browser verification, opt-in specs/plans, and opt-in TDD.
 ---
 
-# Engineering Master Suite
+# Software Engineering, Automation & Web Verification Suite
 
-This skill serves as the primary router and master guide for core software engineering workflows in ACON.
+## Core Invariants (Always Active)
+1. **Verify Pinned Manifests First:** Read `package.json`, `pyproject.toml`, `composer.json`, `Cargo.toml`, or `go.mod` and search existing utilities/models before choosing APIs. Never add dependencies without explicit user approval.
+2. **7-Rung Simplicity (Ponytail):** Apply in order: (1) YAGNI, (2) Codebase reuse, (3) Runtime stdlib, (4) HTML/CSS/OS platform natives, (5) Already-installed packages, (6) 1-to-2-line inline clarity, (7) Minimum working diff (`<=300 lines` per file).
+3. **Safety Floor:** Never trade away parameterized queries, boundary runtime schema validation, explicit error handling, or WCAG 2.2 AA accessibility for shorter code.
+4. **Deterministic Verification:** Verify via project **compiler, typecheck, and linter** checks (plus existing tests). Author new automated tests **only** when explicitly requested or when an intentional behavior change updates an existing test.
 
----
+## Reference Playbooks (Read On Demand)
+Load only the matching reference guide for the task at hand:
 
-## Suite Directory & Child Skills
-
-| Skill Name | Description & When to Activate | Child Path |
-| :--- | :--- | :--- |
-| **`api-design`** | RESTful modeling, RFC 7807 problem details, idempotency keys, keyset pagination, and HMAC webhook reliability. | [`api-design/SKILL.md`](api-design/SKILL.md) |
-| **`code-review`** | Two-axis diff review (Standards adherence + Spec conformance) via parallel subagents. | [`code-review/SKILL.md`](code-review/SKILL.md) |
-| **`codebase-design`** | Discipline and vocabulary for designing deep modules with narrow interfaces and clean seams. | [`codebase-design/SKILL.md`](codebase-design/SKILL.md) |
-| **`diagnosing-bugs`** | Fast-path direct fixes for obvious bugs; phased feedback loop for elusive/flaky bugs. | [`diagnosing-bugs/SKILL.md`](diagnosing-bugs/SKILL.md) |
-| **`frontend-conventions`** | Modular file structure (≤300 lines), pragmatic logic separation, and zero reinvention of UI primitives. | [`frontend-conventions/SKILL.md`](frontend-conventions/SKILL.md) |
-| **`domain-modeling`** | Ubiquitous language definition, scenario stress-testing, and ADR documentation. | [`domain-modeling/SKILL.md`](domain-modeling/SKILL.md) |
-| **`improve-codebase-architecture`** | Scans codebase for deepening opportunities and presents an actionable improvement report. | [`improve-codebase-architecture/SKILL.md`](improve-codebase-architecture/SKILL.md) |
-| **`prototype`** | Rapid throwaway HTML/UI prototypes to validate state and interaction design before production code. | [`prototype/SKILL.md`](prototype/SKILL.md) |
-| **`refactoring`** | Fowler refactoring catalog, Two-Hats rule, guard clauses, extract/inline method, polymorphism, and strangler fig. | [`refactoring/SKILL.md`](refactoring/SKILL.md) |
-| **`setup-ts-deep-modules`** | Enforces deep module boundaries in TypeScript with `dependency-cruiser` (opt-in). | [`setup-ts-deep-modules/SKILL.md`](setup-ts-deep-modules/SKILL.md) |
-| **`tdd`** | Opt-in test-driven development red-green-refactor loop (activate ONLY when tests are explicitly requested). | [`tdd/SKILL.md`](tdd/SKILL.md) |
-| **`to-spec`** | Synthesizes active architectural conversations into an actionable specification (opt-in). | [`to-spec/SKILL.md`](to-spec/SKILL.md) |
-| **`wizard`** | Generates an interactive CLI bash wizard for manual human tasks (cloud setup, secrets). | [`wizard/SKILL.md`](wizard/SKILL.md) |
-| **`zero-downtime-migrations`** | 5-phase Expand/Contract pattern and online index creation (activate ONLY for high-traffic production databases). | [`zero-downtime-migrations/SKILL.md`](zero-downtime-migrations/SKILL.md) |
+| Task / Trigger | Reference Guide |
+| :--- | :--- |
+| Anti-overengineering check, bloat audit, tech-debt scan, or diff simplicity review | [`references/ponytail.md`](references/ponytail.md) |
+| Module boundaries, deep interfaces, seams/adapters, `CONTEXT.md` domain model, or ADRs | [`references/codebase-design.md`](references/codebase-design.md) |
+| Backend endpoints, RFC 7807 errors, idempotency, webhooks, or zero-downtime DB migrations | [`references/api-and-migrations.md`](references/api-and-migrations.md) |
+| Bug root-cause investigation, performance regressions, or behavior-preserving refactoring | [`references/debugging-and-refactoring.md`](references/debugging-and-refactoring.md) (+ [`references/fowler-smells.md`](references/fowler-smells.md)) |
+| Trigger-Transform-Action specs, idempotent HMAC webhooks, n8n/Make/OpenBot flows, or AI node QA | [`references/automation-ai.md`](references/automation-ai.md) |
+| Snapshot-first browser automation, isolated parallel tabs, live local app dogfooding, or auth gates | [`references/browser-use.md`](references/browser-use.md) |
+| Synthesizing an architectural discussion into a technical spec or `/plan` (opt-in only) | [`references/spec-and-plan.md`](references/spec-and-plan.md) |
+| Explicit user request for Test-Driven Development or new automated test suites (opt-in only) | [`references/tdd.md`](references/tdd.md) |
